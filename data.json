@@ -1,0 +1,9 @@
+{
+  "memosHost": "https://demo.usememos.com",
+  "memosToken": "",
+  "insertMode": "cursor",
+  "dailyNotePath": "/",
+  "dailyNoteFormat": "YYYY-MM-DD",
+  "headerTemplate": "## 📝 Memos",
+  "memoFormat": "- **{{time}}** {{content}}"
+}
