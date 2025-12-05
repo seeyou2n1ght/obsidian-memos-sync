@@ -1,6 +1,6 @@
 {
   "name": "obsidian-memos-sync",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Sync your Memos to Obsidian Daily Notes seamlessly.",
   "main": "main.js",
   "scripts": {

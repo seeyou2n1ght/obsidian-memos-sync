@@ -1,7 +1,7 @@
 {
 	"id": "obsidian-memos-sync",
 	"name": "Memos Sync",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"minAppVersion": "0.15.0",
 	"description": "一键同步 Memos 的当天记录到 Daily Note，支持自动归档和去重。",
 	"author": "seeyou2night",
