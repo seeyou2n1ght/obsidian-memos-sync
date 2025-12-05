@@ -1,0 +1,43 @@
+name: Release Obsidian Plugin
+
+on:
+  push:
+    # 当推送 tag 时触发 (例如 v1.0.0)
+    tags:
+      - '*'
+
+permissions:
+  contents: write # 允许 Action 创建 Release
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Use Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '18' # 使用较新的 Node 版本
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build plugin
+        run: npm run build # 这会生成 main.js
+
+      - name: Create Release
+        id: create_release
+        uses: softprops/action-gh-release@v1
+        with:
+          # 将编译好的文件和必要文件上传到 Release
+          files: |
+            main.js
+            manifest.json
+            styles.css
+          draft: false
+          prerelease: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
